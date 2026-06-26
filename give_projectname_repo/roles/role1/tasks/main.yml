@@ -1,0 +1,4 @@
+---
+- name: Add task here
+ ansible.builtin.debug:
+  msg: "Role executed successfully"
